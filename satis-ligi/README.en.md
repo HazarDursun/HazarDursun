@@ -2,6 +2,8 @@
 
 [Türkçe](./README.md) · **English**　|　In development · Closed source
 
+[← Back to profile](../README.en.md)
+
 I run a menswear store. Sometimes the best answer to a customer’s question comes to me just after they’ve walked out the door.
 
 I keep notes on the sales problems I run into and the approaches I try. One question keeps coming up as I read them back. **Can an AI sales assistant take a lesson from a lost sale and apply it to a different customer?**

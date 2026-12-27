@@ -2,6 +2,8 @@
 
 **Türkçe** · [English](./README.en.md)　|　Geliştirme aşamasında · Kapalı kaynak
 
+[← Ana profile dön](../README.md)
+
 Bir erkek giyim mağazası işletiyorum. Bazen müşteri kapıdan çıkar çıkmaz aklıma ona verebileceğim en iyi cevap geliyor.
 
 Gün içinde karşılaştığım satış sorunlarını ve denediğim çözümleri not ediyorum. Bu notları tutarken aklıma bir soru takıldı. **Bir yapay zekâ, kaçırdığı bir satıştan çıkardığı dersi başka bir müşteride kullanabilir mi?**
