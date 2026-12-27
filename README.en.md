@@ -28,7 +28,15 @@ I’m bringing different parts of my life together in ARYA’s desktop app, from
 
 *I want that memory to stay with me even when I switch AI models. ARYA’s code and my personal records stay private.*
 
-## Other projects
+## Five projects, five questions
+
+| Project | What I’m trying to find out |
+| --- | --- |
+| **ARYA** | How well can an AI get to know someone over the years? |
+| **[Satış Ligi](./satis-ligi/README.en.md)** | Can an AI apply a lesson from a lost sale to its next customer? |
+| **Bay Etiket** | How can a problem on the shop floor today become a lesson for the whole team tomorrow? |
+| **Bay Doktor** | How can AI help me make sense of years of personal health records? |
+| **Bay Yönetmen** | Can one person build a production team with AI? |
 
 ### [Satış Ligi · Sales League](./satis-ligi/README.en.md)
 
@@ -36,20 +44,51 @@ Two AI agents try to sell suits to the same ten fictional customers. How can a c
 
 [Read both conversations and guess the score →](./satis-ligi/README.en.md)
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<sub>RETAIL TRAINING</sub>
-<h3>Bay Etiket</h3>
-<p>I turn problems I encounter on the shop floor into short lessons. How would you explain to a customer why one suit costs more than another?</p>
-</td>
-<td width="50%" valign="top">
-<sub>VIDEO PRODUCTION</sub>
-<h3>Bay Yönetmen</h3>
-<p>I’m testing how AI can help me turn an idea into a script and then into scenes. Right now I’m working on keeping an illustrated character recognizable from one scene to the next.</p>
-</td>
-</tr>
-</table>
+### Bay Etiket
+
+I turn problems I encounter on the shop floor into short lessons. How would you explain to a customer why one suit costs more than another?
+
+### Bay Doktor
+
+*Personal health and AI*
+
+If you saw a doctor today, how much could you recall about the tests you’ve had, the medications you’ve taken and the changes in your life over the past five years?
+
+Imagine my doctor asks, “What changed around that time?” I can find the date of a blood test. But how was I sleeping then? How often was I working out? Which medications and supplements was I taking?
+
+I’m building Bay Doktor to help me answer those questions from my own records. I’m experimenting with AI agents that take on different tasks.
+
+- Compare lab results across dates, taking units of measurement into account
+- Look at medication and supplement history alongside sleep, nutrition and activity records from the same period
+- Have a separate reviewer check each assessment against the records behind it
+
+I want to walk into an appointment with a clearer idea of what to share and which questions to ask.
+
+*This personal project isn’t intended for diagnosis or treatment. My health records and the source code stay private.*
+
+### Bay Yönetmen
+
+*AI-assisted video production*
+
+I have an idea. How do I put together a team to research it, write the script, design the scenes and give the finished video an honest critique?
+
+With Bay Yönetmen, I’m experimenting with assigning each stage to a different AI agent.
+
+| Stage | What I’m working on |
+| --- | --- |
+| Research | Choosing a topic, checking sources and finding out what viewers want to know |
+| Script | Story structure and pacing |
+| Illustration | Keeping a character recognizable across scenes |
+| Animation | Movement, camera work and staging |
+| Sound | Voiceover, music and sound design |
+| Editing | Bringing the visuals and audio together |
+| Review | Having an agent outside the production process look for mistakes |
+
+**Can the team learn my visual taste over time?**
+
+When I choose between two drawings of the same character, I record why. Say I like the expression in one and the posture in the other. Can we keep both details in the next scene without my having to describe them all over again?
+
+*In development · Closed source*
 
 ## Experiment notebook
 

@@ -28,7 +28,15 @@ Mağazadaki işlerim, antrenmanlarım, bedenime dair takip ettiğim veriler ve e
 
 *Kullandığım yapay zekâ modeli değişse de bu hafızanın benimle kalmasını istiyorum. ARYA’nın kodu ve kişisel kayıtlarım özel.*
 
-## Diğer çalışmalarım
+## Beş proje, beş soru
+
+| Proje | Peşinden gittiğim soru |
+| --- | --- |
+| **ARYA** | Yapay zekâ bir insanı yıllar içinde ne kadar yakından tanıyabilir? |
+| **[Satış Ligi](./satis-ligi/README.md)** | Bir yapay zekâ, kaçırdığı satıştan öğrendiklerini başka bir müşteride uygulayabilir mi? |
+| **Bay Etiket** | Mağazada bugün yaşadığımız bir sorunu yarın bütün ekip için nasıl bir derse dönüştürebiliriz? |
+| **Bay Doktor** | Yapay zekâ, yıllara yayılan sağlık kayıtlarımı anlamlandırmama nasıl yardımcı olabilir? |
+| **Bay Yönetmen** | Tek bir insan, yapay zekâyla kendi prodüksiyon ekibini kurabilir mi? |
 
 ### [Satış Ligi](./satis-ligi/README.md)
 
@@ -36,20 +44,51 @@ Mağazadaki işlerim, antrenmanlarım, bedenime dair takip ettiğim veriler ve e
 
 [İki konuşmayı oku ve skoru tahmin et →](./satis-ligi/README.md)
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<sub>MAĞAZA EĞİTİMİ</sub>
-<h3>Bay Etiket</h3>
-<p>Mağazada karşılaştığım satış sorunlarından kısa dersler hazırlıyorum. İki takım elbise arasındaki fiyat farkını müşteriye nasıl anlatırsınız?</p>
-</td>
-<td width="50%" valign="top">
-<sub>VİDEO ÜRETİMİ</sub>
-<h3>Bay Yönetmen</h3>
-<p>Bir fikri senaryoya, senaryoyu da sahnelere dönüştürürken yapay zekâdan nasıl yararlanabileceğimi deniyorum. Şu sıralar aynı karakteri farklı sahnelerde tutarlı çizdirmekle uğraşıyorum.</p>
-</td>
-</tr>
-</table>
+### Bay Etiket
+
+Mağazada karşılaştığım satış sorunlarından kısa dersler hazırlıyorum. İki takım elbise arasındaki fiyat farkını müşteriye nasıl anlatırsınız?
+
+### Bay Doktor
+
+*Kişisel sağlık ve yapay zekâ*
+
+Bugün bir doktora gitseniz son beş yılda yaptırdığınız tahlilleri, kullandığınız ilaçları ve hayatınızda nelerin değiştiğini ne kadar eksiksiz anlatabilirsiniz?
+
+Diyelim ki doktorum “O dönemde ne değişmişti?” diye sordu. Tahlilin tarihini bulabilirim. Peki o sıralar nasıl uyuyordum, ne sıklıkla spor yapıyordum, hangi ilaçları ve takviyeleri kullanıyordum?
+
+Bay Doktor’u bu sorulara kendi kayıtlarımdan yanıt bulabilmek için geliştiriyorum. Bu amaçla farklı görevler üstlenen yapay zekâ ajanlarıyla çalışıyorum.
+
+- Laboratuvar sonuçlarını tarih ve ölçü birimlerini dikkate alarak karşılaştırmak
+- İlaç ve takviye geçmişini aynı dönemin uyku, beslenme ve hareket kayıtlarıyla birlikte incelemek
+- Her değerlendirmenin hangi kayda dayandığını ayrı bir denetçi ajanla kontrol etmek
+
+Amacım, doktor görüşmesine giderken hangi bilgileri paylaşacağımı ve hangi soruları soracağımı daha iyi bilmek.
+
+*Bu kişisel proje tanı veya tedavi amacı taşımıyor. Sağlık kayıtlarım ve kaynak kodu gizli.*
+
+### Bay Yönetmen
+
+*Yapay zekâ destekli video üretimi*
+
+Bir fikrim var. O fikri araştıracak, senaryoya dönüştürecek, sahneleri tasarlayacak ve sonunda ortaya çıkan videoyu eleştirecek bir ekibi nasıl kurarım?
+
+Bay Yönetmen’de her aşamayı farklı bir yapay zekâ ajanına vermeyi deniyorum.
+
+| Aşama | Üzerinde çalıştığım konu |
+| --- | --- |
+| Araştırma | Konu seçimi, kaynak kontrolü ve izleyicinin merak ettiği sorular |
+| Senaryo | Hikâyenin akışı ve anlatım temposu |
+| Görsel üretim | Aynı karakteri farklı sahnelerde tutarlı çizdirmek |
+| Animasyon | Hareket, kamera ve sahne düzeni |
+| Ses | Seslendirme, müzik ve ses tasarımı |
+| Kurgu | Görüntü ve sesi bir araya getirmek |
+| Denetim | Hataları üretime katılmayan bir ajanın gözüyle aramak |
+
+**Peki bu ekip zamanla benim estetik anlayışımı öğrenebilir mi?**
+
+Aynı karakterin iki çiziminden birini seçtiğimde nedenini de kaydediyorum. Diyelim ki birinde karakterin bakışını, diğerinde duruşunu beğendim. Sonraki sahnede bu iki ayrıntıyı yeniden tarif etmeden koruyabilecek miyiz?
+
+*Geliştirme aşamasında · Kapalı kaynak*
 
 ## Deney defteri
 
