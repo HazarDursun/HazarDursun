@@ -1,4 +1,4 @@
-![Hazar Dursun · Mağazadan çalışma masasına](./assets/hazar-tr.jpg)
+![Jahcania](./assets/jahcania.jpg)
 
 **Türkçe** · [English](./README.en.md)　 · 　[Projeler](#projeler) · [Şu sıralar](#şu-sıralar) · [Deneyler](#deney-defteri)
 

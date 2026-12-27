@@ -1,4 +1,4 @@
-![Hazar Dursun · From the shop floor to my desk](./assets/hazar-en.jpg)
+![Jahcania](./assets/jahcania.jpg)
 
 [Türkçe](./README.md) · **English**　 · 　[Projects](#projects) · [Now](#now) · [Experiments](#lab-notes)
 
