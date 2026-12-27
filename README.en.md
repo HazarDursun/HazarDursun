@@ -16,28 +16,28 @@ I run a menswear store. Some days I find myself wondering what a customer really
 <a href="./arya/README.en.md"><strong>Meet ARYA →</strong></a>
 </td>
 <td width="50%" valign="top">
-<a href="./satis-ligi/README.en.md"><img src="./assets/satis-ligi.jpg" width="100%" alt="Satış Ligi · Sales simulation"></a>
+<a href="./satis-ligi/README.en.md"><img src="./assets/sales-league.jpg" width="100%" alt="Sales League · AI sales simulation"></a>
 <p>Can an AI apply a lesson from a lost sale to its next customer?</p>
-<a href="./satis-ligi/README.en.md"><strong>Satış Ligi · Guess the score →</strong></a>
+<a href="./satis-ligi/README.en.md"><strong>Guess the Sales League score →</strong></a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="./bay-doktor/README.en.md"><img src="./assets/bay-doktor.jpg" width="100%" alt="Bay Doktor · Personal health"></a>
+<a href="./bay-doktor/README.en.md"><img src="./assets/mr-doctor.jpg" width="100%" alt="Mr. Doctor · Personal health records"></a>
 <p>How can AI help me make sense of years of personal health records?</p>
-<a href="./bay-doktor/README.en.md"><strong>Meet Bay Doktor →</strong></a>
+<a href="./bay-doktor/README.en.md"><strong>Meet Mr. Doctor →</strong></a>
 </td>
 <td width="50%" valign="top">
-<a href="./bay-yonetmen/README.en.md"><img src="./assets/bay-yonetmen.jpg" width="100%" alt="Bay Yönetmen · Video production"></a>
+<a href="./bay-yonetmen/README.en.md"><img src="./assets/mr-director.jpg" width="100%" alt="Mr. Director · Video production"></a>
 <p>Can one person build a production team with AI?</p>
-<a href="./bay-yonetmen/README.en.md"><strong>Meet Bay Yönetmen →</strong></a>
+<a href="./bay-yonetmen/README.en.md"><strong>Meet Mr. Director →</strong></a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="./bay-etiket/README.en.md"><img src="./assets/bay-etiket.jpg" width="100%" alt="Bay Etiket · Retail training"></a>
+<a href="./bay-etiket/README.en.md"><img src="./assets/mr-tag.jpg" width="100%" alt="Mr. Tag · Retail training"></a>
 <p>How can a problem on the shop floor today become a lesson for the whole team tomorrow?</p>
-<a href="./bay-etiket/README.en.md"><strong>Bay Etiket · Try a lesson →</strong></a>
+<a href="./bay-etiket/README.en.md"><strong>Try a lesson with Mr. Tag →</strong></a>
 </td>
 <td width="50%" valign="top">
 <a href="./deneyler/README.en.md"><img src="./assets/experiments.jpg" width="100%" alt="Lab notes · Experiments"></a>
@@ -50,8 +50,8 @@ I run a menswear store. Some days I find myself wondering what a customer really
 ## Now
 
 - **[ARYA](./arya/README.en.md)** · I’m working on a memory system that helps my assistant recall what was going on in my life when I set an idea aside.
-- **[Satış Ligi](./satis-ligi/README.en.md)** · I’m checking whether AI sales assistants apply lessons from earlier conversations when the next customer raises a different objection.
-- **[Bay Yönetmen](./bay-yonetmen/README.en.md)** · I’m testing how to keep Kendi and Gölge recognizable across illustrations, down to their posture and sideways glances.
+- **[Sales League](./satis-ligi/README.en.md)** · I’m checking whether AI sales assistants apply lessons from earlier conversations when the next customer raises a different objection.
+- **[Mr. Director](./bay-yonetmen/README.en.md)** · I’m testing how to keep Kendi and Gölge recognizable across illustrations, down to their posture and sideways glances.
 
 ## Lab notes
 

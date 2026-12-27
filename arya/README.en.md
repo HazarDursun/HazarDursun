@@ -20,7 +20,7 @@ I want a personal AI assistant that gets to know me over the years. I want it to
 
 I’m bringing different parts of my life together in ARYA’s desktop app, from my store to my workouts and the data I track about my body. The app also includes a 3D model of my home.
 
-**Beynim** is the 3D knowledge graph I’m building to explore ARYA’s memory. I can see how people, notes and projects are connected and follow a link back to the original note to understand why a connection was made.
+**My Brain** (*Beynim* in the app) is the 3D knowledge graph I’m building to explore ARYA’s memory. I can see how people, notes and projects are connected and follow a link back to the original note to understand why a connection was made.
 
 *I want that memory to stay with me even when I switch AI models. ARYA’s code and my personal records stay private.*
 
@@ -30,4 +30,4 @@ If **your assistant** could remember one experience from years ago, how would th
 
 ---
 
-[← Back to profile](../README.en.md)　 · 　[Satış Ligi →](../satis-ligi/README.en.md)
+[← Back to profile](../README.en.md)　 · 　[Sales League →](../satis-ligi/README.en.md)

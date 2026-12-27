@@ -1,14 +1,14 @@
-# Bay Yönetmen
+# Mr. Director
 
 [← Back to profile](../README.en.md)　 · 　[Türkçe](./README.md) · **English**
 
-<img align="right" width="23%" src="../assets/bay-yonetmen-portre.jpg" alt="Bay Yönetmen">
+<img align="right" width="23%" src="../assets/bay-yonetmen-portre.jpg" alt="Mr. Director, a clapperboard framing a shot with his hands">
 
 *AI-assisted video production*
 
 I have an idea. How do I put together a team to research it, write the script, design the scenes and give the finished video an honest critique?
 
-With Bay Yönetmen, I’m experimenting with assigning each stage to a different AI agent.
+With Mr. Director, I’m experimenting with assigning each stage to a different AI agent.
 
 | Stage | What I’m working on |
 | --- | --- |
@@ -28,7 +28,7 @@ When I choose between two drawings of the same character, I record why. Say I li
 
 ## Kendi and Gölge
 
-The two characters on this profile are a good example. Kendi is sure he can balance on a stack of blocks. Gölge has his doubts.
+In Turkish, *Kendi* means “self” and *Gölge* means “shadow.” In this scene, Kendi is sure he can balance on a stack of blocks. Gölge has his doubts.
 
 ![Kendi loses his balance. Gölge catches him without losing his skeptical look.](../assets/tuttum.jpg)
 
@@ -36,4 +36,4 @@ The detail I wanted to keep in the last frame was Gölge’s expression. His arm
 
 ---
 
-[← Back to profile](../README.en.md)　 · 　[Bay Etiket →](../bay-etiket/README.en.md)
+[← Back to profile](../README.en.md)　 · 　[Mr. Tag →](../bay-etiket/README.en.md)

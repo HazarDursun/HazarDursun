@@ -1,12 +1,12 @@
-# Bay Etiket
+# Mr. Tag
 
 [← Back to profile](../README.en.md)　 · 　[Türkçe](./README.md) · **English**
 
-<img align="right" width="23%" src="../assets/bay-etiket-portre.jpg" alt="Bay Etiket">
+<img align="right" width="23%" src="../assets/bay-etiket-portre.jpg" alt="Mr. Tag, a blue price tag holding a discount sign">
 
 *Retail training*
 
-I turn problems I encounter on the shop floor into short lessons. How would you explain to a customer why one suit costs more than another?
+With Mr. Tag, I turn problems I encounter on the shop floor into short lessons. How would you explain to a customer why one suit costs more than another?
 
 ## What would you say?
 

@@ -1,4 +1,4 @@
-# Satış Ligi · Sales League
+# Sales League
 
 [Türkçe](./README.md) · **English**　|　In development · Closed source
 
@@ -8,7 +8,7 @@ I run a menswear store. Sometimes the best answer to a customer’s question com
 
 I keep notes on the sales problems I run into and the approaches I try. One question keeps coming up as I read them back. **Can an AI sales assistant take a lesson from a lost sale and apply it to a different customer?**
 
-I’m building Satış Ligi to find out. In this retail sales simulation, two AI agents work in separate shops and try to sell suits to the same ten customers. The questions come from my store. The customers are fictional.
+I’m building Sales League to find out. In this retail sales simulation, two AI agents work in separate shops and try to sell suits to the same ten customers. The questions come from my store. The customers are fictional.
 
 ## One customer, two shops
 
