@@ -1,8 +1,8 @@
 # Sales League
 
-[Türkçe](./README.md) · **English**　|　In development · Closed source
+**English** · [Türkçe](./README.tr.md)　|　In development · Closed source
 
-[← Back to profile](../README.en.md)
+[← Back to profile](../README.md)
 
 I run a menswear store. Sometimes the best answer to a customer’s question comes to me just after they’ve walked out the door.
 
@@ -55,4 +55,4 @@ Right now, I give the assistants notes from past conversations. I don’t retrai
 
 This page describes the experiment and its rules. The application, source code and store records are private.
 
-[← Back to profile](../README.en.md)
+[← Back to profile](../README.md)

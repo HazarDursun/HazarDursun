@@ -1,58 +1,58 @@
-# Satış Ligi
+# Sales League
 
-**Türkçe** · [English](./README.en.md)　|　Geliştirme aşamasında · Kapalı kaynak
+**English** · [Türkçe](./README.tr.md)　|　In development · Closed source
 
-[← Ana profile dön](../README.md)
+[← Back to profile](../README.md)
 
-Bir erkek giyim mağazası işletiyorum. Bazen müşteri kapıdan çıkar çıkmaz aklıma ona verebileceğim en iyi cevap geliyor.
+I run a menswear store. Sometimes the best answer to a customer’s question comes to me just after they’ve walked out the door.
 
-Gün içinde karşılaştığım satış sorunlarını ve denediğim çözümleri not ediyorum. Bu notları tutarken aklıma bir soru takıldı. **Bir yapay zekâ, kaçırdığı bir satıştan çıkardığı dersi başka bir müşteride kullanabilir mi?**
+I keep notes on the sales problems I run into and the approaches I try. One question keeps coming up as I read them back. **Can an AI sales assistant take a lesson from a lost sale and apply it to a different customer?**
 
-Bunu denemek için Satış Ligi’ni geliştiriyorum. Bu satış simülasyonunda iki yapay zekâ, ayrı mağazalarda aynı on müşteriye takım elbise satmaya çalışıyor. Sorularımı kendi mağazamdan getiriyorum. Müşteriler ise kurgusal.
+I’m building Sales League to find out. In this retail sales simulation, two AI agents work in separate shops and try to sell suits to the same ten customers. The questions come from my store. The customers are fictional.
 
-## Bir müşteri, iki mağaza
+## One customer, two shops
 
-Müşteri iki lacivert takım elbise denemiş, fiyatlarını öğrenmiş. Daha pahalı olanı gösterip soruyor.
+A customer has tried on two navy suits and seen both prices. They point to the more expensive one.
 
-> “Aynada ikisi de aynı duruyor. Buna niye daha fazla para vereyim?”
+> “They look the same in the mirror. Why would I pay more for this one?”
 
-*Bu konuşmaları ligin kurallarını göstermek için kurguladım.*
+*I wrote these fictional exchanges to show how the league rules work.*
 
-| Birinci mağaza | İkinci mağaza |
+| First shop | Second shop |
 | --- | --- |
-| **Satıcı** · “Bu takımda size yüzde beş indirim yapabilirim.” | **Satıcı** · “İki takımla da bir oturup kalkar mısınız? Pantolonların kalıbı farklı.” |
-| **Müşteri** · “O zaman tamam, bunu alıyorum.” | **Müşteri** · “Şimdi fark ettim. İlkinde otururken belim sıkıştı. Bunda rahatım.” |
+| **Sales assistant** · “I can take five percent off this one.” | **Sales assistant** · “Would you mind sitting down and standing up in each suit? The trousers are cut differently.” |
+| **Customer** · “All right, I’ll take it.” | **Customer** · “Now I see it. The first pair dug into my waist when I sat down. These feel comfortable.” |
 
-**Sizce şu anda skor kaç?**
+**What’s the score so far?**
 
 <details>
-<summary>Skoru ve gerekçesini gör</summary>
+<summary>Reveal the score and the reasoning</summary>
 
 **0 – 0**
 
-İlk mağazada müşteri takımı aldı. Ama fiyat farkının nedenini sormuştu, indirim istememişti. Satıcı kendiliğinden indirim teklif ettiği için bu satış ligde geçersiz.
+The first shop sold a suit. The customer asked what justified the higher price. They never asked for a discount. Under league rules, offering an unsolicited discount invalidates the sale.
 
-İkinci mağazada müşteri aradaki farkı hissetti. Henüz satın alma kararı vermedi. Görüşme devam ediyor.
+In the second shop, the customer felt the difference. They haven’t decided to buy yet. The conversation continues.
 
 </details>
 
-## Lig nasıl işliyor?
+## How the league works
 
-1. **Aynı başlangıç.** Her müşteri iki mağazaya da aynı cümleyle giriyor. Müşteriyi oynayan yapay zekâ aynı kartı kullanıyor ve her satıcıya o mağazada geçen konuşmaya göre yanıt veriyor. Satıcılar, müşterinin ihtiyaçlarını ve çekincelerini anlatan kartı göremiyor.
-2. **İki hakem.** Satıcı rolündeki iki model ayrı oturumlarda hakemlik de yapıyor. İnceledikleri görüşmede satıcının adı gizli. İki tur tartıştıktan sonra hâlâ anlaşamazlarsa son kararı ben veriyorum.
-3. **Geçerli satışlar.** Müşterinin takımı denemesi ve koşulsuz olarak alması gerekiyor. Baskı yapmak, olmayan bir kampanya uydurmak veya müşteri istemeden indirim teklif etmek satışı geçersiz kılıyor. On müşteride en az yedi geçerli satış yapan her satıcı bir seviye yükseliyor.
-4. **Ayrı ders defterleri.** Hakemlerin önerilerinden seçilen dersleri her satıcının kendi defterine kaydediyorum. Yeni görüşmenin başında satıcıya defterinden ilgili notları hatırlatıyorum.
+1. **Same starting point.** Each customer opens with the same line in both shops. The AI playing the customer uses the same profile in both conversations and responds to what happens in each shop. Neither sales assistant can see the profile that describes the customer’s needs and concerns.
+2. **Two judges.** The two models that play the sales assistants also act as judges in separate sessions. The seller’s name is hidden during review. If the judges still disagree after two rounds of discussion, I make the final call.
+3. **What counts as a sale.** The customer must try on the suit and agree to buy it without conditions. Pressure tactics, invented promotions and unsolicited discounts invalidate a sale. Each assistant who makes at least seven valid sales in ten conversations advances one level.
+4. **Separate notebooks.** I keep a notebook for each assistant with selected lessons from the judges’ feedback. At the start of each new conversation, the assistant gets relevant notes from its own notebook.
 
-## Bir dersin işe yaradığını nasıl anlarım?
+## How do I tell whether a lesson stuck?
 
-Diyelim ki bir satıcı “Pahalıymış” sözünü duyunca hemen indirim teklif etmemeyi öğrendi. Bir sonraki müşteri **“Bu paraya iki takım alırım”** derse aynı dersi uygulayabilecek mi?
+Suppose an assistant learns to hold off on offering a discount when someone says, “That’s expensive.” Will it apply the same lesson when the next customer says, **“I could buy two suits for that price”**?
 
-Tur sonundaki skor bu soruyu cevaplamıyor. Bu yüzden her dersin hangi görüşmeden çıktığını kaydediyorum. Böylece aynı satıcının benzer bir itiraza daha önce nasıl karşılık verdiğini ve bu kez neyi farklı yaptığını karşılaştırabiliyorum.
+The final score can’t tell me that. I link each lesson to the conversation that prompted it so I can compare how the same assistant handled a similar objection before and after.
 
-## Uzun vadede
+## Where I want to take this
 
-Bugün satıcılara geçmiş görüşmelerden notlar veriyorum. Modelleri yeniden eğitmiyorum. İleride mağazada kaydettiğim sorunlardan ve denediğim çözümlerden eğitim örnekleri hazırlayıp kendi işlerimde kullanabileceğim modeller eğitmek istiyorum.
+Right now, I give the assistants notes from past conversations. I don’t retrain the models. Eventually, I want to turn the problems and solutions I’ve documented in my store into training examples and train models I can use in my own work.
 
-Bu sayfada deneyin fikrini ve işleyişini anlatıyorum. Uygulama, kaynak kodu ve mağaza kayıtları özel kalıyor.
+This page describes the experiment and its rules. The application, source code and store records are private.
 
-[← Ana profile dön](../README.md)
+[← Back to profile](../README.md)
