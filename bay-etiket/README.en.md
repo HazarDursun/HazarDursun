@@ -1,6 +1,6 @@
 # Mr. Tag
 
-[← Back to profile](../README.en.md)　 · 　[Türkçe](./README.md) · **English**
+[← Back to profile](../README.md)　 · 　**English** · [Türkçe](./README.tr.md)
 
 <img align="right" width="23%" src="../assets/bay-etiket-portre.jpg" alt="Mr. Tag, a blue price tag holding a discount sign">
 
@@ -31,8 +31,8 @@ And if both feel equally comfortable? We haven’t found a reason for this custo
 
 Two AI agents try to sell suits to the same ten fictional customers. How can a customer say “I’ll take it” and the sales assistant still score zero?
 
-[Read both conversations and guess the score →](../satis-ligi/README.en.md)
+[Read both conversations and guess the score →](../satis-ligi/README.md)
 
 ---
 
-[← Back to profile](../README.en.md)　 · 　[Lab notes →](../deneyler/README.en.md)
+[← Back to profile](../README.md)　 · 　[Lab notes →](../deneyler/README.md)

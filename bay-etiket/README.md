@@ -1,38 +1,38 @@
-# Bay Etiket
+# Mr. Tag
 
-[← Ana profile dön](../README.md)　 · 　**Türkçe** · [English](./README.en.md)
+[← Back to profile](../README.md)　 · 　**English** · [Türkçe](./README.tr.md)
 
-<img align="right" width="23%" src="../assets/bay-etiket-portre.jpg" alt="Bay Etiket">
+<img align="right" width="23%" src="../assets/bay-etiket-portre.jpg" alt="Mr. Tag, a blue price tag holding a discount sign">
 
-*Mağaza eğitimi*
+*Retail training*
 
-Mağazada karşılaştığım satış sorunlarından kısa dersler hazırlıyorum. İki takım elbise arasındaki fiyat farkını müşteriye nasıl anlatırsınız?
+With Mr. Tag, I turn problems I encounter on the shop floor into short lessons. How would you explain to a customer why one suit costs more than another?
 
-## Siz olsanız ne söylerdiniz?
+## What would you say?
 
-Bir müşteri iki takım elbiseyi yan yana koyup soruyor.
+Imagine a customer comparing two suits side by side.
 
-> “İkisi de lacivert, ikisi de üstüme oldu. Buna neden daha fazla ödeyeyim?”
+> “They’re both navy and they both fit. Why should I pay more for this one?”
 
-Kendinizi satış danışmanının yerine koyun. Müşteriye soracağınız ilk soru ne olurdu?
+Put yourself in the sales assistant’s shoes. What would you ask first?
 
 <details>
-<summary>Benim deneyeceğim yanıt</summary>
+<summary>The answer I’d try</summary>
 
-“Bu takımı en çok nerede giyeceksiniz?” diye sorardım. Gününü masada geçirecekse iki takımla da oturup kalkmasını önerirdim. Ayakta aynaya bakarken fark etmediği bir şey, oturduğunda belirginleşebilir.
+I’d ask, “Where do you expect to wear the suit most often?” If they spend the day at a desk, I’d invite them to sit down in each suit. They might notice something they missed while standing in front of a mirror.
 
-Peki ya müşteri ikisinde de aynı rahatlığı hissediyorsa? O zaman daha pahalı olanı seçmesi için henüz bir gerekçe bulamamışız demektir.
+And if both feel equally comfortable? We haven’t found a reason for this customer to pay more yet.
 
 </details>
 
-*Bu örnekteki diyalog kurgusal. Mağazaya ve müşterilere ait kayıtları paylaşmıyorum.*
+*This example is fictional. Store and customer records stay private.*
 
-## Aynı soru Satış Ligi’nde
+## The same question in Sales League
 
-İki yapay zekâ aynı on kurgusal müşteriye takım elbise satmaya çalışıyor. Müşteri “Alıyorum” dediği hâlde satıcı nasıl sıfır puan alabilir?
+Two AI agents try to sell suits to the same ten fictional customers. How can a customer say “I’ll take it” and the sales assistant still score zero?
 
-[İki konuşmayı oku ve skoru tahmin et →](../satis-ligi/README.md)
+[Read both conversations and guess the score →](../satis-ligi/README.md)
 
 ---
 
-[← Ana profile dön](../README.md)　 · 　[Deney defteri →](../deneyler/README.md)
+[← Back to profile](../README.md)　 · 　[Lab notes →](../deneyler/README.md)
