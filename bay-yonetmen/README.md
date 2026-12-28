@@ -1,39 +1,39 @@
-# Bay Yönetmen
+# Mr. Director
 
-[← Ana profile dön](../README.md)　 · 　**Türkçe** · [English](./README.en.md)
+[← Back to profile](../README.md)　 · 　**English** · [Türkçe](./README.tr.md)
 
-<img align="right" width="23%" src="../assets/bay-yonetmen-portre.jpg" alt="Bay Yönetmen">
+<img align="right" width="23%" src="../assets/bay-yonetmen-portre.jpg" alt="Mr. Director, a clapperboard framing a shot with his hands">
 
-*Yapay zekâ destekli video üretimi*
+*AI-assisted video production*
 
-Bir fikrim var. O fikri araştıracak, senaryoya dönüştürecek, sahneleri tasarlayacak ve sonunda ortaya çıkan videoyu eleştirecek bir ekibi nasıl kurarım?
+I have an idea. How do I put together a team to research it, write the script, design the scenes and give the finished video an honest critique?
 
-Bay Yönetmen’de her aşamayı farklı bir yapay zekâ ajanına vermeyi deniyorum.
+With Mr. Director, I’m experimenting with assigning each stage to a different AI agent.
 
-| Aşama | Üzerinde çalıştığım konu |
+| Stage | What I’m working on |
 | --- | --- |
-| Araştırma | Konu seçimi, kaynak kontrolü ve izleyicinin merak ettiği sorular |
-| Senaryo | Hikâyenin akışı ve anlatım temposu |
-| Görsel üretim | Aynı karakteri farklı sahnelerde tutarlı çizdirmek |
-| Animasyon | Hareket, kamera ve sahne düzeni |
-| Ses | Seslendirme, müzik ve ses tasarımı |
-| Kurgu | Görüntü ve sesi bir araya getirmek |
-| Denetim | Hataları üretime katılmayan bir ajanın gözüyle aramak |
+| Research | Choosing a topic, checking sources and finding out what viewers want to know |
+| Script | Story structure and pacing |
+| Illustration | Keeping a character recognizable across scenes |
+| Animation | Movement, camera work and staging |
+| Sound | Voiceover, music and sound design |
+| Editing | Bringing the visuals and audio together |
+| Review | Having an agent outside the production process look for mistakes |
 
-**Peki bu ekip zamanla benim estetik anlayışımı öğrenebilir mi?**
+**Can the team learn my visual taste over time?**
 
-Aynı karakterin iki çiziminden birini seçtiğimde nedenini de kaydediyorum. Diyelim ki birinde karakterin bakışını, diğerinde duruşunu beğendim. Sonraki sahnede bu iki ayrıntıyı yeniden tarif etmeden koruyabilecek miyiz?
+When I choose between two drawings of the same character, I record why. Say I like the expression in one and the posture in the other. Can we keep both details in the next scene without my having to describe them all over again?
 
-*Geliştirme aşamasında · Kapalı kaynak*
+*In development · Closed source*
 
-## Kendi ve Gölgesi
+## Kendi and Gölge
 
-Bu profildeki iki karakter iyi bir örnek. Kendi, üst üste dizdiği parçaların üzerinde dengede kalacağına emin. Gölge pek ikna olmuş görünmüyor.
+In Turkish, *Kendi* means “self” and *Gölge* means “shadow.” In this scene, Kendi is sure he can balance on a stack of blocks. Gölge has his doubts.
 
-![Kendi dengesini kaybediyor. Gölge, kuşkucu bakışını hiç bozmadan onu yakalıyor.](../assets/tuttum.jpg)
+![Kendi loses his balance. Gölge catches him without losing his skeptical look.](../assets/tuttum.jpg)
 
-Son karede korumak istediğim ayrıntı Gölge’nin bakışıydı. Kollarını açıp Kendi’yi tutuyor, yüz ifadesi hâlâ “Ben demiştim” diyor.
+The detail I wanted to keep in the last frame was Gölge’s expression. His arms reach out to catch Kendi, but his eyes still say “I told you so.”
 
 ---
 
-[← Ana profile dön](../README.md)　 · 　[Bay Etiket →](../bay-etiket/README.md)
+[← Back to profile](../README.md)　 · 　[Mr. Tag →](../bay-etiket/README.md)

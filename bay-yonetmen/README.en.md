@@ -1,6 +1,6 @@
 # Mr. Director
 
-[← Back to profile](../README.en.md)　 · 　[Türkçe](./README.md) · **English**
+[← Back to profile](../README.md)　 · 　**English** · [Türkçe](./README.tr.md)
 
 <img align="right" width="23%" src="../assets/bay-yonetmen-portre.jpg" alt="Mr. Director, a clapperboard framing a shot with his hands">
 
@@ -36,4 +36,4 @@ The detail I wanted to keep in the last frame was Gölge’s expression. His arm
 
 ---
 
-[← Back to profile](../README.en.md)　 · 　[Mr. Tag →](../bay-etiket/README.en.md)
+[← Back to profile](../README.md)　 · 　[Mr. Tag →](../bay-etiket/README.md)
