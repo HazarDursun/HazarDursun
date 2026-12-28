@@ -1,6 +1,6 @@
 # Lab notes
 
-[← Back to profile](../README.en.md)　 · 　[Türkçe](./README.md) · **English**
+[← Back to profile](../README.md)　 · 　**English** · [Türkçe](./README.tr.md)
 
 ## XHigh vs Medium
 
@@ -17,7 +17,7 @@ Medium was faster in all 23 comparisons. In this test, the average wait dropped 
 
 The customer made the same decision under both settings at every step. Yet one reply implied the customer had already tried on a garment before choosing a size. Matching decisions don’t establish equal response quality. I didn’t measure sales performance in this test.
 
-[How does Sales League work?](../satis-ligi/README.en.md)
+[How does Sales League work?](../satis-ligi/README.md)
 
 ## Piper
 
@@ -27,4 +27,4 @@ I tested a voice I designed for ARYA using Piper. I trained a small model for 65
 
 ---
 
-[← Back to profile](../README.en.md)　 · 　[ARYA →](../arya/README.en.md)
+[← Back to profile](../README.md)　 · 　[ARYA →](../arya/README.md)

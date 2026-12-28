@@ -1,30 +1,30 @@
-# Deney defteri
+# Lab notes
 
-[← Ana profile dön](../README.md)　 · 　**Türkçe** · [English](./README.en.md)
+[← Back to profile](../README.md)　 · 　**English** · [Türkçe](./README.tr.md)
 
-## XHigh ve Medium
+## XHigh vs Medium
 
-**Satış Ligi · Müşterinin yanıtını beklerken geçen süreyi nasıl kısalttım?**
+**Sales League · How I cut the wait for a simulated customer’s reply**
 
-Üç kurgusal müşteriyle yapılan görüşmelerden 23 adım seçtim. Müşteriyi oynayan modelin her adımda ne kadar sürede yanıt verdiğini XHigh ve Medium ayarlarında ölçtüm. Her adımda müşteri kartını, konuşma geçmişini ve satıcının son mesajını sabit tuttum.
+I chose 23 points in conversations with three fictional customers. At each one, I timed the customer model’s reply on both XHigh and Medium. I kept the customer profile, conversation history and the seller’s last message identical across both settings.
 
-| Yanıt süresi | XHigh | Medium |
+| Response time | XHigh | Medium |
 | --- | ---: | ---: |
-| Ortalama | 61,01 sn | 15,42 sn |
-| Medyan | 52,31 sn | 15,78 sn |
+| Mean | 61.01 s | 15.42 s |
+| Median | 52.31 s | 15.78 s |
 
-Medium bu denemede 23 adımın tamamında daha hızlıydı. Ortalama bekleme süresi **%74,7** kısaldı.
+Medium was faster in all 23 comparisons. In this test, the average wait dropped by **74.7%**.
 
-İki ayarda da müşteri aynı kararı verdi. Yine de yanıtlar arasında önemli bir fark gördüm. Bir yanıtta müşteri, henüz beden seçilmeden kıyafeti denemiş gibi konuştu. Kararların eşleşmesi, yanıtların aynı kalitede olduğunu göstermiyor. Bu denemede satış başarısını ölçmedim.
+The customer made the same decision under both settings at every step. Yet one reply implied the customer had already tried on a garment before choosing a size. Matching decisions don’t establish equal response quality. I didn’t measure sales performance in this test.
 
-[Satış Ligi nasıl işliyor?](../satis-ligi/README.md)
+[How does Sales League work?](../satis-ligi/README.md)
 
 ## Piper
 
-**ARYA · On dakikalık kayıtla nasıl bir ses elde ettim?**
+**ARYA · Can I build a clear voice from ten minutes of audio?**
 
-ARYA için tasarladığım sesi Piper ile denedim. Küçük bir modeli 222 cümleden oluşan yaklaşık on dakikalık bir ses kaydıyla 650 tur eğittim. Kelimeler kulağıma bulanık geldi. Bu sürümü ARYA’ya bağlamadım.
+I tested a voice I designed for ARYA using Piper. I trained a small model for 650 epochs on 222 sentences, roughly ten minutes of audio. The words sounded muddy to me, so I haven’t connected this version to ARYA.
 
 ---
 
-[← Ana profile dön](../README.md)　 · 　[ARYA →](../arya/README.md)
+[← Back to profile](../README.md)　 · 　[ARYA →](../arya/README.md)
