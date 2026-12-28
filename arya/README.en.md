@@ -1,6 +1,6 @@
 # ARYA · An assistant that gets to know me
 
-[← Back to profile](../README.en.md)　 · 　[Türkçe](./README.md) · **English**
+[← Back to profile](../README.md)　 · 　**English** · [Türkçe](./README.tr.md)
 
 ## Does your Jarvis really know you?
 
@@ -24,10 +24,10 @@ I’m bringing different parts of my life together in ARYA’s desktop app, from
 
 *I want that memory to stay with me even when I switch AI models. ARYA’s code and my personal records stay private.*
 
-**[My voice experiment for ARYA →](../deneyler/README.en.md#piper)**
+**[My voice experiment for ARYA →](../deneyler/README.md#piper)**
 
 If **your assistant** could remember one experience from years ago, how would that change its answer to you today?
 
 ---
 
-[← Back to profile](../README.en.md)　 · 　[Sales League →](../satis-ligi/README.en.md)
+[← Back to profile](../README.md)　 · 　[Sales League →](../satis-ligi/README.md)

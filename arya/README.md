@@ -1,33 +1,33 @@
-# ARYA · Beni tanıyan bir asistan
+# ARYA · An assistant that gets to know me
 
-[← Ana profile dön](../README.md)　 · 　**Türkçe** · [English](./README.en.md)
+[← Back to profile](../README.md)　 · 　**English** · [Türkçe](./README.tr.md)
 
-## Jarvis sizi gerçekten tanıyor mu?
+## Does your Jarvis really know you?
 
-Instagram’da kendi Jarvis’ini yapan insanlara denk gelmişsinizdir. Ben o videoları izlerken hep şunu merak ediyorum. **Kamera kapandığında o asistan hayatınıza ne katıyor?**
+You’ve probably seen people showing off their own versions of Jarvis on Instagram. Whenever I watch those videos, I wonder **what difference the assistant makes once the camera stops rolling.**
 
-Diyelim ki bir yıl önce heyecanla başladığım bir işten vazgeçtim. Bugün aynı fikirle **ARYA**’ya döndüm. Aramızda şöyle bir konuşma geçmesini isterdim.
+Imagine I walked away from a project a year ago, even though I was excited about it. Today I bring the idea up again with **ARYA**. Here’s how I’d like that conversation to go.
 
-> **Ben** — O işi tekrar denesek mi?
+> **Me** — Think we should give it another shot?
 >
-> **ARYA** — Geçen yıl bu fikir mağazada yaşadığın bir sorundan çıkmıştı. Sonra her akşamını işe ayırınca arkadaşlarına hiç vakit kalmadığını söylemiştin. Bu kez akşamlarını kendine ayırabileceğin bir yol düşünelim mi?
+> **ARYA** — You came up with that idea to solve a problem at the store. Later, you told me you were working every evening and hardly saw your friends. Want to find a way to try again and keep your evenings free?
 
-Bu konuşmada benim için en değerli kelime “akşamlarını”. Çünkü fikrin nereden çıktığını, o dönem neler yaşadığımı ve sonunda neden vazgeçtiğimi bilen bir asistan, bugün bana başka bir yol önerebilir.
+The word that matters to me here is “evenings.” An assistant that remembers what sparked the idea, what was happening in my life and why I walked away can help me find a different way forward today.
 
-### ARYA’yı bu yüzden geliştiriyorum
+### That’s why I’m building ARYA
 
-Yıllar içinde beni tanıyan bir kişisel yapay zekâ asistanı istiyorum. Arkadaşlarımın hayatımdaki yerini, birlikte yaşadıklarımızı ve bunların bende nasıl bir iz bıraktığını anlayabilsin. Bazen bir öneride bulunsun, bazen de önce “Bugün hâlâ böyle mi hissediyorsun?” diye sorsun. Bir asistanda aradığım duygusal zekâ biraz da bu.
+I want a personal AI assistant that gets to know me over the years. I want it to understand what my friends mean to me, what we’ve been through together and how those experiences shaped me. Sometimes I’d like it to offer advice. Other times I’d like it to ask, “Do you still feel that way?” That’s part of what emotional intelligence in an assistant means to me.
 
-Mağazadaki işlerim, antrenmanlarım, bedenime dair takip ettiğim veriler ve evim aynı hayatın parçaları. ARYA’nın masaüstü uygulamasında bunları bir araya getiriyorum. Evimin üç boyutlu modeli de bu uygulamanın içinde.
+I’m bringing different parts of my life together in ARYA’s desktop app, from my store to my workouts and the data I track about my body. The app also includes a 3D model of my home.
 
-**Beynim**, ARYA’nın kişisel hafızasını incelemek için geliştirdiğim üç boyutlu bilgi haritası. Burada kişiler, notlar ve projeler arasındaki bağlantıları görebiliyor, bir bağlantının neden kurulduğunu anlamak için kaynak nota dönebiliyorum.
+**My Brain** (*Beynim* in the app) is the 3D knowledge graph I’m building to explore ARYA’s memory. I can see how people, notes and projects are connected and follow a link back to the original note to understand why a connection was made.
 
-*Kullandığım yapay zekâ modeli değişse de bu hafızanın benimle kalmasını istiyorum. ARYA’nın kodu ve kişisel kayıtlarım özel.*
+*I want that memory to stay with me even when I switch AI models. ARYA’s code and my personal records stay private.*
 
-**[ARYA için ses denemem →](../deneyler/README.md#piper)**
+**[My voice experiment for ARYA →](../deneyler/README.md#piper)**
 
-**Sizin asistanınız** yıllar önce yaşadığınız tek bir şeyi hatırlayabilseydi, bugün size nasıl farklı bir cevap verirdi?
+If **your assistant** could remember one experience from years ago, how would that change its answer to you today?
 
 ---
 
-[← Ana profile dön](../README.md)　 · 　[Satış Ligi →](../satis-ligi/README.md)
+[← Back to profile](../README.md)　 · 　[Sales League →](../satis-ligi/README.md)
