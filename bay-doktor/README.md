@@ -1,25 +1,25 @@
-# Bay Doktor
+# Mr. Doctor
 
-[← Ana profile dön](../README.md)　 · 　**Türkçe** · [English](./README.en.md)
+[← Back to profile](../README.md)　 · 　**English** · [Türkçe](./README.tr.md)
 
-<img align="right" width="23%" src="../assets/bay-doktor-portre.jpg" alt="Bay Doktor">
+<img align="right" width="23%" src="../assets/bay-doktor-portre.jpg" alt="Mr. Doctor, a medicine bottle wearing a head mirror and a stethoscope">
 
-*Kişisel sağlık ve yapay zekâ*
+*Personal health and AI*
 
-Bugün bir doktora gitseniz son beş yılda yaptırdığınız tahlilleri, kullandığınız ilaçları ve hayatınızda nelerin değiştiğini ne kadar eksiksiz anlatabilirsiniz?
+If you saw a doctor today, how much could you recall about the tests you’ve had, the medications you’ve taken and the changes in your life over the past five years?
 
-Diyelim ki doktorum “O dönemde ne değişmişti?” diye sordu. Tahlilin tarihini bulabilirim. Peki o sıralar nasıl uyuyordum, ne sıklıkla spor yapıyordum, hangi ilaçları ve takviyeleri kullanıyordum?
+Imagine my doctor asks, “What changed around that time?” I can find the date of a blood test. But how was I sleeping then? How often was I working out? Which medications and supplements was I taking?
 
-Bay Doktor’u bu sorulara kendi kayıtlarımdan yanıt bulabilmek için geliştiriyorum. Bu amaçla farklı görevler üstlenen yapay zekâ ajanlarıyla çalışıyorum.
+I’m building Mr. Doctor to help me answer those questions from my own records. I’m experimenting with AI agents that take on different tasks.
 
-- Laboratuvar sonuçlarını tarih ve ölçü birimlerini dikkate alarak karşılaştırmak
-- İlaç ve takviye geçmişini aynı dönemin uyku, beslenme ve hareket kayıtlarıyla birlikte incelemek
-- Her değerlendirmenin hangi kayda dayandığını ayrı bir denetçi ajanla kontrol etmek
+- Compare lab results across dates, taking units of measurement into account
+- Look at medication and supplement history alongside sleep, nutrition and activity records from the same period
+- Have a separate reviewer check each assessment against the records behind it
 
-Amacım, doktor görüşmesine giderken hangi bilgileri paylaşacağımı ve hangi soruları soracağımı daha iyi bilmek.
+I want to walk into an appointment with a clearer idea of what to share and which questions to ask.
 
-*Bu kişisel proje tanı veya tedavi amacı taşımıyor. Sağlık kayıtlarım ve kaynak kodu gizli.*
+*This personal project isn’t intended for diagnosis or treatment. My health records and the source code stay private.*
 
 ---
 
-[← Ana profile dön](../README.md)　 · 　[Bay Yönetmen →](../bay-yonetmen/README.md)
+[← Back to profile](../README.md)　 · 　[Mr. Director →](../bay-yonetmen/README.md)

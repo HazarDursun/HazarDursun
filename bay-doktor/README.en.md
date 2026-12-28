@@ -1,6 +1,6 @@
 # Mr. Doctor
 
-[← Back to profile](../README.en.md)　 · 　[Türkçe](./README.md) · **English**
+[← Back to profile](../README.md)　 · 　**English** · [Türkçe](./README.tr.md)
 
 <img align="right" width="23%" src="../assets/bay-doktor-portre.jpg" alt="Mr. Doctor, a medicine bottle wearing a head mirror and a stethoscope">
 
@@ -22,4 +22,4 @@ I want to walk into an appointment with a clearer idea of what to share and whic
 
 ---
 
-[← Back to profile](../README.en.md)　 · 　[Mr. Director →](../bay-yonetmen/README.en.md)
+[← Back to profile](../README.md)　 · 　[Mr. Director →](../bay-yonetmen/README.md)
