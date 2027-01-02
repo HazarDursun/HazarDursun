@@ -1,6 +1,6 @@
 ![Jahcania](./assets/jahcania.jpg)
 
-**English** · [Türkçe](./README.tr.md)　 · 　[Projects](#projects) · [Now](#now) · [Experiments](#lab-notes)　 · 　[X](https://x.com/HazarDursun1)
+**English** · [Türkçe](./README.tr.md)　 · 　[Projects](#projects) · [Now](#now) · [Experiments](#lab-notes)
 
 I’m **Hazar**, an entrepreneur. I run experiments to satisfy my curiosity, try to solve problems in my own life with technology, and share what I learn.
 

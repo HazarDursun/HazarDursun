@@ -1,6 +1,6 @@
 ![Jahcania](./assets/jahcania.jpg)
 
-[English](./README.md) · **Türkçe**　 · 　[Projeler](#projeler) · [Şu sıralar](#şu-sıralar) · [Deneyler](#deney-defteri)　 · 　[X](https://x.com/HazarDursun1)
+[English](./README.md) · **Türkçe**　 · 　[Projeler](#projeler) · [Şu sıralar](#şu-sıralar) · [Deneyler](#deney-defteri)
 
 Ben **Hazar**. Merak ettiğim konularda deneyler yapan, kendi hayatımdaki problemleri teknolojiyle çözmeye çalışan ve öğrendiklerimi insanlarla paylaşan bir girişimciyim.
 
